@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    url: jdbc:h2:file:./data/taskdb;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE
+  flyway:
+    locations: classpath:db/migration,classpath:db/dev-data
+  h2:
+    console:
+      enabled: true

@@ -1,0 +1,10 @@
+# Production placeholders. A production RDBMS (PostgreSQL recommended, design T-01) and its JDBC driver
+# must be supplied at deployment time; embedded H2 is not suitable for production.
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+  h2:
+    console:
+      enabled: false

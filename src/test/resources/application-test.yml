@@ -1,0 +1,4 @@
+spring:
+  datasource:
+    # A separate in-memory database per Spring test context, in PostgreSQL compatibility mode.
+    url: jdbc:h2:mem:test-${random.uuid};MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1
